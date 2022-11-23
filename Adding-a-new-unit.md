@@ -92,7 +92,7 @@ Right click Root Selection Entries and add in a new Entry Link. Link it to the n
 
 Under Categories, add in 'HQ'. You don't need to re-add the keywords you had previously added in as they will be duplicated if you do. By adding in HQ here, you are giving the Castellan a Battlefield role.
 
-Save the file and create a new roster in battlescribe with the 9th ed imperial guard force. You should now be able to see your Castellan and equip him with both a boltgun and a bolt pistol.
+Save the file and create a new roster in battlescribe with the 9th ed imperial guard force. You should now be able to see your Castellan where you can equip him with both a boltgun and a bolt pistol if you want.
 
 ![image](https://user-images.githubusercontent.com/118828186/203462411-c18f5ecf-2318-40c4-bcda-44f6e82f5361.png)
 
