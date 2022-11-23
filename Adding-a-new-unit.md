@@ -4,7 +4,7 @@ Expand The Shared Selection Entries section and right click + copy a unit (At th
 
 ![image](https://user-images.githubusercontent.com/118828186/203455637-8ddc70e8-8345-4241-b5eb-7438c15029cd.png)
 
-Select the Shared Selection Entries heading and paste in the Company Commander. You want to get the heading selected so you don't then paste the copy of the company commander as a nested entry under the original Company Commander.
+Select the Shared Selection Entries heading and paste in the Company Commander. You want to get the heading selected so that you don't then paste the copy of the company commander as a nested entry under the original Company Commander.
 
 ![image](https://user-images.githubusercontent.com/118828186/203456007-b08dcf75-9507-4dec-802c-8b2c4a71d885.png)
 
