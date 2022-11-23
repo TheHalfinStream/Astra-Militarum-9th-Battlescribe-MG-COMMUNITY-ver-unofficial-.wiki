@@ -31,7 +31,8 @@ _Quick Constraints:_ Idek
 
 What we want to do next is to update the Reference, Costs and Categories fields as explained above to include the appropriate values and keywords. In the Categories section, be sure to remove the existing 'Faction:<REGIMENT>' Category/Keyword as this is no longer relevant for 9th ed.
 
-_Unit Datasheet Stats_
+**Unit Datasheet Stats**
+
 To fix up the stats for our Company Commander-Turned Castellan, find the 'Company Commander' Profile on the left 
 
 ![image](https://user-images.githubusercontent.com/118828186/203458039-ac978454-7121-4945-ab86-bf5e05d3a0ba.png)
